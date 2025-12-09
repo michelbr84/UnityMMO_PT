@@ -8,7 +8,6 @@ namespace UnityMMO
         public long Value;
     }
 
-    [DisallowMultipleComponent] 
-    public class UIDProxy : ComponentDataProxy<UID> { }
+    public class UIDProxy : MonoBehaviour { public long Value; }
 
 }

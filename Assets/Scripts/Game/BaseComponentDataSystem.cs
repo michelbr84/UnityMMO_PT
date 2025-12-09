@@ -6,7 +6,7 @@ using UnityEngine;
 using UnityEngine.Profiling;
 
 // [DisableAutoCreation]
-public abstract class BaseComponentSystem : ComponentSystem
+public abstract class BaseComponentSystem : SystemBase
 {
     protected BaseComponentSystem(GameWorld world)
     {

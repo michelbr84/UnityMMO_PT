@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.IO;
 using System.Runtime.Serialization.Json;
 using System.Text;
-using Cinemachine;
+using Unity.Cinemachine;
 using Unity.Entities;
 using Unity.Mathematics;
 using Unity.Transforms;
@@ -46,7 +46,7 @@ public class SceneMgr : MonoBehaviour
     public Transform SceneObjContainer { get =>sceneObjContainer; }
     public int CurSceneID { get => curSceneID; set => curSceneID = value; }
 
-    Cinemachine.CinemachineFreeLook freeLookCamera;
+    Unity.Cinemachine.CinemachineFreeLook freeLookCamera;
     Transform freeLookCameraTrans;
     Transform mainCameraTrans;
 

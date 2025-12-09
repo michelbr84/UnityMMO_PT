@@ -1,6 +1,6 @@
 using System;
 using System.Collections.Generic;
-using Cinemachine;
+using Unity.Cinemachine;
 using Sproto;
 using Unity.Entities;
 using Unity.Mathematics;

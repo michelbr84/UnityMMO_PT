@@ -12,7 +12,7 @@ using UnityMMO.Component;
 namespace UnityMMO
 {
     [DisableAutoCreation]
-    public class PlayerInputSystem : ComponentSystem
+    public partial class PlayerInputSystem : SystemBase
     {
         public PlayerInputSystem()
         {

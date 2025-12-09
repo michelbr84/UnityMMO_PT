@@ -7,7 +7,7 @@ using UnityMMO;
 using UnityMMO.Component;
 
 [DisableAutoCreation]
-public class LocomotionStateSys : BaseComponentSystem
+public partial class LocomotionStateSys : BaseComponentSystem
 {
     public LocomotionStateSys(GameWorld world) : base(world) {}
 

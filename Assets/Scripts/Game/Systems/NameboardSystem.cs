@@ -9,7 +9,7 @@ using UnityMMO.Component;
 namespace UnityMMO
 {
 [DisableAutoCreation]
-public class NameboardSystem : BaseComponentSystem
+public partial class NameboardSystem : BaseComponentSystem
 {
     EntityQuery Group;
     Transform nameboardCanvas;

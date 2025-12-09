@@ -1,4 +1,4 @@
-using Cinemachine;
+using Unity.Cinemachine;
 using Sproto;
 using Unity.Collections;
 using Unity.Entities;

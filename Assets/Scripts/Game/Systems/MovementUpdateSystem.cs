@@ -7,7 +7,7 @@ using UnityMMO;
 using UnityMMO.Component;
 
 [DisableAutoCreation]
-public class MovementUpdateSystem : BaseComponentSystem
+public partial class MovementUpdateSystem : BaseComponentSystem
 {
     public MovementUpdateSystem(GameWorld world) : base(world) {}
 
@@ -161,7 +161,7 @@ public class MovementUpdateSystem : BaseComponentSystem
 
 
 [DisableAutoCreation]
-class MovementHandleGroundCollision : BaseComponentSystem
+partial class MovementHandleGroundCollision : BaseComponentSystem
 {
     public MovementHandleGroundCollision(GameWorld world) : base(world)
     {
@@ -225,7 +225,7 @@ class MovementHandleGroundCollision : BaseComponentSystem
 
 
 [DisableAutoCreation]
-public class CreateTargetPosFromUserInputSystem : BaseComponentSystem
+public partial class CreateTargetPosFromUserInputSystem : BaseComponentSystem
 {
     public CreateTargetPosFromUserInputSystem(GameWorld world) : base(world) {}
 

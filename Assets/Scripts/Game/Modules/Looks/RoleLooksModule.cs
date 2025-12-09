@@ -51,7 +51,7 @@ public struct RoleLooksNetRequest : IComponentData
 }
 
 [DisableAutoCreation]
-public class HandleRoleLooksNetRequest : BaseComponentSystem
+public partial class HandleRoleLooksNetRequest : BaseComponentSystem
 {
     EntityQuery RequestGroup;
     public HandleRoleLooksNetRequest(GameWorld world) : base(world)
@@ -139,7 +139,7 @@ public class HandleRoleLooksNetRequest : BaseComponentSystem
 
 //当有玩家离主角较近时，且未加载过模型的话就给它加个RoleLooks
 [DisableAutoCreation]
-public class HandleRoleLooks : BaseComponentSystem
+public partial class HandleRoleLooks : BaseComponentSystem
 {
     EntityQuery RoleGroup;
     public HandleRoleLooks(GameWorld world) : base(world)
@@ -197,7 +197,7 @@ public class HandleRoleLooks : BaseComponentSystem
 
 //当存在RoleLooksSpawnRequest组件时就给它加载一个RoleLooks外观
 [DisableAutoCreation]
-public class HandleRoleLooksSpawnRequests : BaseComponentSystem
+public partial class HandleRoleLooksSpawnRequests : BaseComponentSystem
 {
     EntityQuery SpawnGroup;
 
@@ -284,7 +284,7 @@ public class HandleRoleLooksSpawnRequests : BaseComponentSystem
 }
 
 [DisableAutoCreation]
-public class HandleLooksFollowLogicTransform : BaseComponentSystem
+public partial class HandleLooksFollowLogicTransform : BaseComponentSystem
 {
     EntityQuery Group;
 

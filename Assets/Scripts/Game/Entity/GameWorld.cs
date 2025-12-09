@@ -58,7 +58,7 @@ public struct EntityGroupChildren : IBufferElementData
 }
 
 [DisableAutoCreation]
-public class DestroyDespawning : ComponentSystem
+public partial class DestroyDespawning : SystemBase
 {
     EntityQuery Group;
 

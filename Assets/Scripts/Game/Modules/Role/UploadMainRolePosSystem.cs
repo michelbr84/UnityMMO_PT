@@ -8,7 +8,7 @@ using Unity.Collections;
 using UnityMMO.Component;
 
 [DisableAutoCreation]
-public class UploadMainRolePosSystem : BaseComponentSystem
+public partial class UploadMainRolePosSystem : BaseComponentSystem
 {
     float lastSynchTime = 0;
     EntityQuery group;

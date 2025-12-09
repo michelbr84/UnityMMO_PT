@@ -1,5 +1,5 @@
 using System;
-using Cinemachine;
+using Unity.Cinemachine;
 using Unity.Entities;
 using Unity.Mathematics;
 using Unity.Transforms;
@@ -27,7 +27,7 @@ public struct TimelineSpawnRequest : IComponentData
 
 
 [DisableAutoCreation]
-public class TimelineSpawnSystem : BaseComponentSystem
+public partial class TimelineSpawnSystem : BaseComponentSystem
 {
     public TimelineSpawnSystem(GameWorld world) : base(world) {}
     // ComponentGroup RequestGroup;
